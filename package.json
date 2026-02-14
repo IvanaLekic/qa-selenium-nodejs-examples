@@ -1,0 +1,21 @@
+{
+  "name": "vezbe",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  
+  "scripts": {
+    "test": "mocha --timeout 60000 --exit"
+    
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chai": "^6.0.1",
+    "chai-as-promised": "^8.0.2",
+    "mocha": "^11.7.2",
+    "selenium-webdriver": "^4.35.0"
+  }
+}
